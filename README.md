@@ -1,13 +1,15 @@
 <p align="center">
-  <img src="./assets/eikon-banner.svg" alt="Eikon 1.0 Banner" width="100%" />
+  <img src="./assets/eikon-banner.png" alt="Eikon 1.0" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://huggingface.co/rezuca/eikon-1.0"><img src="https://img.shields.io/badge/Hugging%20Face-rezuca%2Feikon--1.0-e62243?style=flat-square&labelColor=090a0e" alt="Hugging Face Model" /></a>
-  <a href="https://github.com/rezuca/Eikon/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-2563eb?style=flat-square&labelColor=090a0e" alt="Release v1.0.0" /></a>
-  <img src="https://img.shields.io/badge/License-Apache%202.0-e62243?style=flat-square&labelColor=090a0e" alt="Apache 2.0 License" />
-  <img src="https://img.shields.io/badge/Hardware-TPU%20v5e--1%20%7C%20GPU-2563eb?style=flat-square&labelColor=090a0e" alt="Hardware TPU v5e-1" />
-  <img src="https://img.shields.io/badge/Safety-NSFW%20Gate%20ON-e5e7eb?style=flat-square&labelColor=090a0e" alt="Safety Gate Active" />
+  <a href="https://huggingface.co/rezuca/eikon-1.0">Model Weights</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://github.com/rezuca/Eikon/releases/tag/v1.0.0">Release v1.0.0</a>
+  &nbsp;&middot;&nbsp;
+  <a href="./REZUCA_NOTICE.md">Apache 2.0</a>
+  &nbsp;&middot;&nbsp;
+  <a href="./RESPONSIBLE_USE.md">Responsible Use</a>
 </p>
 
 <p align="center">
