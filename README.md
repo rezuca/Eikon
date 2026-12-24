@@ -3,13 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://huggingface.co/rezuca/eikon-1.0">Model Weights</a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://github.com/rezuca/Eikon/releases/tag/v1.0.0">Release v1.0.0</a>
-  &nbsp;&middot;&nbsp;
-  <a href="./REZUCA_NOTICE.md">Apache 2.0</a>
-  &nbsp;&middot;&nbsp;
-  <a href="./RESPONSIBLE_USE.md">Responsible Use</a>
+  <a href="https://huggingface.co/rezuca/eikon-1.0"><img src="https://img.shields.io/badge/Hugging%20Face-rezuca%2Feikon--1.0-a63a4c?style=flat-square&labelColor=111114" alt="Hugging Face Model" /></a>
+  <a href="https://github.com/rezuca/Eikon/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/Release-v1.0.0-2a2a32?style=flat-square&labelColor=111114" alt="Release v1.0.0" /></a>
+  <a href="./REZUCA_NOTICE.md"><img src="https://img.shields.io/badge/License-Apache%202.0-2a2a32?style=flat-square&labelColor=111114" alt="Apache 2.0 License" /></a>
+  <img src="https://img.shields.io/badge/Hardware-TPU%20v5e--1-2a2a32?style=flat-square&labelColor=111114" alt="Hardware TPU v5e-1" />
+  <a href="./RESPONSIBLE_USE.md"><img src="https://img.shields.io/badge/Safety-NSFW%20Gate%20ON-2a2a32?style=flat-square&labelColor=111114" alt="Safety Gate Active" /></a>
 </p>
 
 <p align="center">
