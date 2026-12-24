@@ -109,6 +109,31 @@ else:
     print("Blocked: output triggered NSFW safety filter.")
 ```
 
+## Architecture & Repository Structure
+
+Eikon 1.0 runs on top of `diffusers`' **`Flux2KleinPipeline`** wrapped by a lightweight Python studio/server layer in [`src/`](./src/)—it does **not** use a separate custom CUDA/Triton kernel engine.
+
+```text
+Eikon/
+├── assets/
+│   ├── eikon-banner.png        # 1600×520 README header
+│   ├── eikon-mascot.png        # Eikon mascot avatar
+│   └── instagram.svg           # Inline Instagram link icon
+├── samples/
+│   ├── mountain_sunrise_2k.png # 16:9 2K txt2img output
+│   └── courtyard_portrait.png  # 1:1 native portrait output
+├── src/
+│   ├── eikon_engine.py         # Generation, TPU patch, Real-ESRGAN & NSFW gate
+│   ├── eikon_server.py         # Lightweight API/server wrapper
+│   └── README.md               # Engine usage notes
+├── DATASET_ATTRIBUTION.md      # CC-BY dataset & upstream weight credits
+├── LICENSE                     # Apache License 2.0
+├── RESPONSIBLE_USE.md          # Safety & responsible use policy
+└── REZUCA_NOTICE.md            # Attribution & trademark notice
+```
+
+> **Evaluation & Attribution Note:** A side-by-side comparison grid against stock `FLUX.2-klein-4B` (same prompt & seed) and full per-image CC-BY creator metadata exports are planned for the next minor update. See [`DATASET_ATTRIBUTION.md`](./DATASET_ATTRIBUTION.md) for current dataset and upstream weight attribution.
+
 ## License & Attribution
 
 **Eikon 1.0** is released under the **Apache License 2.0**.
