@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <strong>Eikon 1.0</strong> is an Apache 2.0 open-weight LoRA image generation and reference-editing model built by <strong>Rezuca</strong> (<a href="https://www.instagram.com/rezucai">@rezucai</a>).<br/>
+  <strong>Eikon 1.0</strong> is an Apache 2.0 open-weight LoRA image generation and reference-editing model built by <strong>Rezuca</strong> <a href="https://www.instagram.com/rezucai" title="Rezuca on Instagram"><img src="./assets/instagram.svg" alt="Instagram" width="14" height="14" align="absmiddle" /></a>.<br/>
   Fine-tuned on a <strong>Google Colab TPU v5e-1</strong> via <strong>TorchTPU</strong>, pairing <strong>4-step generation</strong> with <strong>Real-ESRGAN 2K/4K upscaling</strong> and built-in NSFW safety gating.
 </p>
 
